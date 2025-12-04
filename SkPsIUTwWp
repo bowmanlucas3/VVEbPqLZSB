@@ -1,0 +1,30 @@
+```python
+import random
+
+def random_number():
+    return random.randint(1, 100)
+
+num = random_number()
+
+if num % 2 == 0:
+    print("Số {} là số chẵn.".format(num))
+else:
+    print("Số {} là số lẻ.".format(num))
+
+for i in range(num):
+    if i % 2 == 0:
+        print("{} là số chẵn.".format(i))
+    else:
+        print("{} là số lẻ.".format(i))
+
+while num > 0:
+    num -= 1
+    print(num)
+
+lucky_number = random_number()
+
+if lucky_number == 7:
+    print("Bạn đã trúng số 7! Chúc mừng!")
+else:
+    print("Số may mắn của bạn là: {}".format(lucky_number))
+```
